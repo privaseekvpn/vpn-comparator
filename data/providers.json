@@ -1,0 +1,297 @@
+[
+  {
+    "slug": "nordvpn",
+    "name": "NordVPN",
+    "affiliate_link": "PASTE_YOUR_NORDVPN_AFFILIATE_LINK_HERE",
+    "features_en": [
+      "Audited no\u2011logs",
+      "Meshnet",
+      "Double VPN",
+      "Very fast"
+    ],
+    "features_fr": [
+      "Audits no\u2011logs",
+      "Meshnet",
+      "Double VPN",
+      "Tr\u00e8s rapide"
+    ],
+    "tags": [
+      "Streaming",
+      "Privacy",
+      "Travel"
+    ],
+    "plans": [
+      [
+        "1 month",
+        "$12.99"
+      ],
+      [
+        "1 year",
+        "$59.88 ($4.99/mo)"
+      ],
+      [
+        "2 years",
+        "$80.73 ($3.49/mo)"
+      ]
+    ]
+  },
+  {
+    "slug": "surfshark",
+    "name": "Surfshark",
+    "affiliate_link": "PASTE_YOUR_SURFSHARK_AFFILIATE_LINK_HERE",
+    "features_en": [
+      "Unlimited devices",
+      "Ad block (CleanWeb)",
+      "Rotating IP"
+    ],
+    "features_fr": [
+      "Appareils illimit\u00e9s",
+      "Bloqueur de pubs (CleanWeb)",
+      "IP rotative"
+    ],
+    "tags": [
+      "Families",
+      "Budget"
+    ],
+    "plans": [
+      [
+        "1 month",
+        "$15.45"
+      ],
+      [
+        "1 year",
+        "$41.88 ($3.49/mo)"
+      ],
+      [
+        "2 years",
+        "$59.76 ($2.49/mo)"
+      ]
+    ]
+  },
+  {
+    "slug": "expressvpn",
+    "name": "ExpressVPN",
+    "affiliate_link": "PASTE_YOUR_EXPRESSVPN_AFFILIATE_LINK_HERE",
+    "features_en": [
+      "RAM\u2011only servers",
+      "Lightway protocol",
+      "Top unblocking"
+    ],
+    "features_fr": [
+      "Serveurs RAM\u2011only",
+      "Protocole Lightway",
+      "D\u00e9blocage au top"
+    ],
+    "tags": [
+      "Ease of use",
+      "Streaming"
+    ],
+    "plans": [
+      [
+        "1 month",
+        "$12.95"
+      ],
+      [
+        "6 months",
+        "$59.95 ($9.99/mo)"
+      ],
+      [
+        "12 months",
+        "$99.95 ($8.32/mo)"
+      ]
+    ]
+  },
+  {
+    "slug": "protonvpn",
+    "name": "Proton VPN",
+    "affiliate_link": "PASTE_YOUR_PROTONVPN_AFFILIATE_LINK_HERE",
+    "features_en": [
+      "Open\u2011source apps",
+      "Swiss\u2011based",
+      "Secure Core"
+    ],
+    "features_fr": [
+      "Apps open\u2011source",
+      "Bas\u00e9 en Suisse",
+      "Secure Core"
+    ],
+    "tags": [
+      "Privacy",
+      "Open\u2011source"
+    ],
+    "plans": [
+      [
+        "Free",
+        "$0 (limited)"
+      ],
+      [
+        "12 months",
+        "$71.88 ($5.99/mo)"
+      ],
+      [
+        "24 months",
+        "$95.76 ($3.99/mo)"
+      ]
+    ]
+  },
+  {
+    "slug": "cyberghost",
+    "name": "CyberGhost",
+    "affiliate_link": "PASTE_YOUR_CYBERGHOST_AFFILIATE_LINK_HERE",
+    "features_en": [
+      "Great for streaming",
+      "Large server network"
+    ],
+    "features_fr": [
+      "Tr\u00e8s bon pour le streaming",
+      "Grand r\u00e9seau de serveurs"
+    ],
+    "tags": [
+      "Streaming",
+      "Ease of use"
+    ],
+    "plans": [
+      [
+        "1 month",
+        "$12.99"
+      ],
+      [
+        "24 months",
+        "$56.73 ($2.36/mo)"
+      ]
+    ]
+  },
+  {
+    "slug": "pia",
+    "name": "Private Internet Access",
+    "affiliate_link": "PASTE_YOUR_PIA_AFFILIATE_LINK_HERE",
+    "features_en": [
+      "Open\u2011source clients",
+      "Many servers"
+    ],
+    "features_fr": [
+      "Clients open\u2011source",
+      "Beaucoup de serveurs"
+    ],
+    "tags": [
+      "Power users",
+      "Privacy"
+    ],
+    "plans": [
+      [
+        "1 month",
+        "$11.95"
+      ],
+      [
+        "2 years",
+        "$56.94 ($2.37/mo)"
+      ]
+    ]
+  },
+  {
+    "slug": "atlasvpn",
+    "name": "AtlasVPN",
+    "affiliate_link": "PASTE_YOUR_ATLASVPN_AFFILIATE_LINK_HERE",
+    "features_en": [
+      "Affordable",
+      "Unlimited devices"
+    ],
+    "features_fr": [
+      "Abordable",
+      "Appareils illimit\u00e9s"
+    ],
+    "tags": [
+      "Budget",
+      "Families"
+    ],
+    "plans": [
+      [
+        "1 month",
+        "$10.99"
+      ],
+      [
+        "12 months",
+        "$49.99 ($4.17/mo)"
+      ]
+    ]
+  },
+  {
+    "slug": "ivacy",
+    "name": "Ivacy",
+    "affiliate_link": "PASTE_YOUR_IVACY_AFFILIATE_LINK_HERE",
+    "features_en": [
+      "Split tunneling",
+      "Budget\u2011friendly"
+    ],
+    "features_fr": [
+      "Split tunneling",
+      "Petit budget"
+    ],
+    "tags": [
+      "Budget"
+    ],
+    "plans": [
+      [
+        "1 month",
+        "$9.95"
+      ],
+      [
+        "5 years",
+        "$60 ($1/mo)"
+      ]
+    ]
+  },
+  {
+    "slug": "purevpn",
+    "name": "PureVPN",
+    "affiliate_link": "PASTE_YOUR_PUREVPN_AFFILIATE_LINK_HERE",
+    "features_en": [
+      "Always\u2011on audit",
+      "Good for streaming"
+    ],
+    "features_fr": [
+      "Audit continu",
+      "Bien pour le streaming"
+    ],
+    "tags": [
+      "Streaming"
+    ],
+    "plans": [
+      [
+        "1 month",
+        "$10.95"
+      ],
+      [
+        "2 years",
+        "$53.95 ($2.25/mo)"
+      ]
+    ]
+  },
+  {
+    "slug": "vyprvpn",
+    "name": "VyprVPN",
+    "affiliate_link": "PASTE_YOUR_VYPRVPN_AFFILIATE_LINK_HERE",
+    "features_en": [
+      "Chameleon protocol",
+      "Owns its network"
+    ],
+    "features_fr": [
+      "Protocole Chameleon",
+      "R\u00e9seau propri\u00e9taire"
+    ],
+    "tags": [
+      "Privacy",
+      "Travel"
+    ],
+    "plans": [
+      [
+        "1 month",
+        "$10"
+      ],
+      [
+        "12 months",
+        "$60 ($5/mo)"
+      ]
+    ]
+  }
+]
